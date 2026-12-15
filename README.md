@@ -1,23 +1,23 @@
 # Assignment4_IntroToR
-Programmer: Katie Hansen
-Programming Language: R
-R Version: 4.6.1
-Script Version: 1.0
-Submission Date: December 14, 2026
+- Programmer: Katie Hansen
+- Programming Language: R
+- R Version: 4.6.1
+- Script Version: 1.0
+- Submission Date: December 14, 2026
 
 ## Purpose
 This R script analyzes a DNA sequence from the human chromosome 1 alternative assembly (chr1_GL383518v1_alt) downloaded from the UCSC Genome Browser. The program reads the DNA sequence, identifies nucleotides at specific positions, and generates the sequence's reverse complement. It also counts how many times each nucleotide (A, C, G, and T) appears in every 1,000-base section. These counts are organized into a data frame, and the total number of nucleotides in each section is calculated to identify any differences from the expected count of 1,000.
 
 ## Required Files
-chr1_GL383518v1_alt.fa.gz: A compressed FASTA file containing the human chromosome 1 alternative assembly DNA sequence.
-ReadMe.md: This file explains the script's purpose, required software, and instructions for running the program.
-You can download the DNA sequence from the UCSC Genome Browser (https://hgdownload.soe.ucsc.edu/goldenPath/hg38/chromosomes/).
+- chr1_GL383518v1_alt.fa.gz: A compressed FASTA file containing the human chromosome 1 alternative assembly DNA sequence.
+- ReadMe.md: This file explains the script's purpose, required software, and instructions for running the program.
+- You can download the DNA sequence from the UCSC Genome Browser (https://hgdownload.soe.ucsc.edu/goldenPath/hg38/chromosomes/).
 
 ## Required Software and Packages
-R: The programming language used to run the script.
-RStudio (optional): An application that makes it easier to write, edit, and run R code.
-Biostrings: An R package used to read DNA sequences, create reverse complements, and count nucleotides.
-BiocManager: A package used to install Biostrings.
+- R: The programming language used to run the script.
+-RStudio (optional): An application that makes it easier to write, edit, and run R code.
+- Biostrings: An R package used to read DNA sequences, create reverse complements, and count nucleotides.
+- BiocManager: A package used to install Biostrings.
 
 ## Instructions for Running the Script
 Step 1: Install R and RStudio
