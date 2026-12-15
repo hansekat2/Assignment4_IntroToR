@@ -20,33 +20,33 @@ This R script analyzes a DNA sequence from the human chromosome 1 alternative as
 - BiocManager: A package used to install Biostrings.
 
 ## Instructions for Running the Script
-Step 1: Install R and RStudio
+- Step 1: Install R and RStudio
 Download and install R from https://cran.r-project.org/. RStudio can also be installed if preferred.
-Step 2: Download the DNA sequence
+- Step 2: Download the DNA sequence
 Go to the UCSC Genome Browser and download: chr1_GL383518v1_alt.fa.gz
 Save the file in the same folder as the R script.
-Step 3: Install and load Biostrings
+- Step 3: Install and load Biostrings
 Open R or RStudio and run:
 > install.packages("BiocManager")
 > BiocManager::install("Biostrings")
 > library(Biostrings)
 The installation commands only need to be run if the packages are not already installed.
-Step 4: Set the working directory
+- Step 4: Set the working directory
 Set the working directory to the folder containing the R script and DNA sequence file.
 In RStudio, select: Session > Set Working Directory > Choose Directory
-Step 5: Run the R script
+- Step 5: Run the R script
 Open chromosome1_analysis.R in RStudio and run the script.
-Step 6: View the results
+- Step 6: View the results
 The script will:
-- Read the chromosome 1 DNA sequence.
-- Print the 10th and 758th nucleotides.
-- Create the reverse complement of the DNA sequence.
-- Print the 79th nucleotide of the reverse complement.
-- Print nucleotides 500 through 800 of the reverse complement.
-- Count A, C, G, and T in each 1,000-base section.
-- Organize the nucleotide counts into a data frame.
-- Calculate the total nucleotide count for each kilobase.
-- Identify any sections where the total differs from 1,000.
+1. Read the chromosome 1 DNA sequence.
+2. Print the 10th and 758th nucleotides.
+3. Create the reverse complement of the DNA sequence.
+4. Print the 79th nucleotide of the reverse complement.
+5. Print nucleotides 500 through 800 of the reverse complement.
+6. Count A, C, G, and T in each 1,000-base section.
+7. Organize the nucleotide counts into a data frame.
+8. Calculate the total nucleotide count for each kilobase.
+9. Identify any sections where the total differs from 1,000.
 The results can be viewed in the R console or RStudio Environment.
 
 ##Files and Objects Created
