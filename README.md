@@ -49,7 +49,7 @@ The script will:
 9. Identify any sections where the total differs from 1,000.
 The results can be viewed in the R console or RStudio Environment.
 
-##Files and Objects Created
+## Files and Objects Created
 The script does not automatically save any new output files. Instead, it creates several objects in R that contain the results of the analysis.
 
 - seq: Stores the original DNA sequence.
