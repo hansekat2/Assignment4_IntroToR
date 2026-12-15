@@ -1,5 +1,5 @@
 # Assignment4_IntroToR
-Programmer: Katie Hansen
+## Programmer: Katie Hansen
 Programming Language: R
 R Version: [Enter your R version]
 Script Version: 1.0
