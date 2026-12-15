@@ -1,7 +1,7 @@
 # Assignment4_IntroToR
-## Programmer: Katie Hansen
+Programmer: Katie Hansen
 Programming Language: R
-R Version: [Enter your R version]
+R Version: 4.6.1
 Script Version: 1.0
 Submission Date: December 14, 2026
 
